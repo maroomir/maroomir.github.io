@@ -10,6 +10,8 @@ maroomir가 직접 만들어 내놓은 앱의 소개, 개인정보 처리방침,
 | `/jobping/` | `jobping/index.html` | jobping 소개와 문의처 |
 | `/jobping/privacy/` | `jobping/privacy/index.html` | jobping 개인정보 처리방침 |
 
+`jobping/screens/`의 앱 화면은 Google Play에 올리는 스크린샷을 폭 540px로 줄인 것입니다. 스토어 그림을 바꾸면 함께 바꿉니다.
+
 `style.css`는 모든 페이지가 함께 씁니다. `.nojekyll`은 GitHub Pages가 파일을 가공하지 않고 그대로 내보내게 합니다.
 
 ## 지키는 것
